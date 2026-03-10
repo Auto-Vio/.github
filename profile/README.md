@@ -6,6 +6,10 @@ Transform text prompts into professional videos using AI. No video editing skill
 
 ## What is AutoVio?
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Auto-Vio/autovio/main/AutoVio-Gif.gif" alt="AutoVio Demo" width="800">
+</p>
+
 AutoVio is an open-source platform that automates video production for developers and content creators. Write a prompt or a few lines of code, and AutoVio's AI pipeline generates scenarios, images, and videos automatically.
 
 **Perfect for:**
